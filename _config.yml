@@ -1,0 +1,57 @@
+# Site settings
+title: Ibnu Cipta Ramadhan
+description: >-
+  Lecturer in Electronics Engineering at Politeknik Elektronika Negeri Surabaya (PENS).
+  Research on efficient AI across the computing stack: from algorithms and edge
+  deployment to FPGA acceleration and hardware architecture.
+url: "https://ibdhan.github.io"
+baseurl: ""
+lang: en_US
+timezone: Asia/Jakarta
+
+# Person / links (used by includes)
+author:
+  name: Ibnu Cipta Ramadhan
+  role: Lecturer at Politeknik Elektronika Negeri Surabaya (PENS)
+  email_display: ibnu.ramadhan [at] pens.ac.id
+  office: "Gedung D4, Room D305, PENS, Surabaya"
+  cv_url: "https://github.com/ibdhan/latex-academic-cv/raw/master/output/cv_en.pdf"
+  links:
+    scholar: "https://scholar.google.com/citations?user=uCN7gawAAAAJ"
+    sinta: "https://sinta.kemdiktisaintek.go.id/authors/profile/6942940"
+    orcid: "https://orcid.org/0009-0008-6147-752X"
+    linkedin: "https://www.linkedin.com/in/ibnu-cipta-ramadhan-5b3662177/"
+    github: "https://github.com/ibdhan"
+
+# GoatCounter analytics: fill in the site code (e.g. "ibdhan") to enable.
+goatcounter: ""
+
+# jekyll-seo-tag
+title_separator: "|"
+social:
+  name: Ibnu Cipta Ramadhan
+  links:
+    - "https://scholar.google.com/citations?user=uCN7gawAAAAJ"
+    - "https://orcid.org/0009-0008-6147-752X"
+    - "https://www.linkedin.com/in/ibnu-cipta-ramadhan-5b3662177/"
+    - "https://github.com/ibdhan"
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+      image: /assets/images/ibnu_portrait_2_compress.png
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .bundle
+  - .jekyll-cache
+  - tools

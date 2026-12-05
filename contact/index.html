@@ -1,0 +1,45 @@
+---
+title: Contact
+description: How to reach Ibnu Cipta Ramadhan for research collaboration, student supervision, or industry projects.
+body_class: page-contact
+---
+{%- assign l = site.author.links -%}
+<section id="contact" class="section">
+    <div class="container">
+        <div class="section-title">
+            <h1>Contact</h1>
+            <div class="underline"></div>
+            <p class="section-subtitle">
+                Open to research collaboration on efficient AI and FPGA acceleration, student projects,
+                and industry partnerships.
+            </p>
+        </div>
+
+        <div class="contact-grid">
+            <div class="contact-card">
+                <h3><i class="fas fa-envelope"></i> Email</h3>
+                <p>{{ site.author.email_display }}</p>
+            </div>
+            <div class="contact-card">
+                <h3><i class="fas fa-map-marker-alt"></i> Office</h3>
+                <p>{{ site.author.office }}</p>
+            </div>
+            <div class="contact-card">
+                <h3><i class="fab fa-linkedin"></i> LinkedIn</h3>
+                <p><a href="{{ l.linkedin }}" target="_blank" rel="noopener">Ibnu Cipta Ramadhan</a></p>
+            </div>
+            <div class="contact-card">
+                <h3><i class="fab fa-github"></i> GitHub</h3>
+                <p><a href="{{ l.github }}" target="_blank" rel="noopener">github.com/ibdhan</a></p>
+            </div>
+            <div class="contact-card">
+                <h3><i class="fas fa-graduation-cap"></i> Scholar profiles</h3>
+                <p>
+                    <a href="{{ l.scholar }}" target="_blank" rel="noopener">Google Scholar</a> ·
+                    <a href="{{ l.sinta }}" target="_blank" rel="noopener">SINTA</a> ·
+                    <a href="{{ l.orcid }}" target="_blank" rel="noopener">ORCID</a>
+                </p>
+            </div>
+        </div>
+    </div>
+</section>

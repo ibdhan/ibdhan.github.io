@@ -1,68 +1,44 @@
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Personal Website of Ibnu C. Ramadhan">
-    <title>Ibnu's Webpage</title>
-    <!-- Favicon -->
-    <link rel="icon" type="image/png" href="/assets/images/favicon-no-bg-8bit.png">
-    <link rel="apple-touch-icon" href="/assets/images/favicon-no-bg-8bit.png">
-
-    <!-- Google Fonts: Inter -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
-        rel="stylesheet">
-
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="/css/style.css">
-
-    <!-- FontAwesome for Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-</head>
-
-<body>
-
-    <div id="header-placeholder"></div>
-
-    <main>
-        <!-- Home / Hero Section -->
-        <section id="home" class="hero section">
-            <div class="container hero-container">
-                <div class="hero-content">
-                    <p class="greeting">Hello, I'm</p>
-                    <h1 class="hero-title">Ibnu C. Ramadhan</h1>
-                    <h2 class="hero-subtitle">Lecturer at Politeknik Elektronika Negeri Surabaya (PENS)</h2>
-                    <p class="hero-description">
-                        My work is centered around Efficient AI Systems, Computer Vision, and Intelligent Sensing.
-                        Passionate about research, teaching and mentoring students.
-                    </p>
-                    <div class="hero-buttons">
-                        <a href="/about/" class="btn btn-primary">More About Me</a>
-                        <a href="/publications/" class="btn btn-secondary">View Publications</a>
-                    </div>
-                    <div class="hero-social">
-                        <a href="https://scholar.google.com/citations?user=uCN7gawAAAAJ" target="_blank"
-                            aria-label="Google Scholar"><i class="fas fa-graduation-cap"></i></a>
-                        <a href="https://www.linkedin.com/in/ibnu-cipta-ramadhan-5b3662177/" target="_blank"
-                            aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                        <a href="https://github.com/ibdhan" target="_blank" aria-label="GitHub"><i
-                                class="fab fa-github"></i></a>
-                    </div>
-                </div>
-                <div class="hero-image">
-                    <img src="/assets/images/ibnu_portrait_2_compress.png" alt="Profile Photo of Ibnu C. Ramadhan">
-                </div>
+---
+hero: true
+---
+<section id="home" class="hero section">
+    <div class="container hero-container">
+        <div class="hero-content">
+            <p class="greeting">Hello, I'm</p>
+            <h1 class="hero-title">{{ site.author.name }}</h1>
+            <h2 class="hero-subtitle">{{ site.author.role }}</h2>
+            <p class="hero-description">
+                I work on making AI efficient across the whole computing stack: from lightweight
+                algorithms, to deployment on edge GPUs (NVIDIA Jetson, TensorRT), down to FPGA
+                accelerators and hardware architecture.
+            </p>
+            <div class="hero-buttons">
+                <a href="{{ site.author.cv_url }}" class="btn btn-primary" target="_blank" rel="noopener"><i class="fas fa-file-download"></i> Download CV</a>
+                <a href="{{ '/research/' | relative_url }}" class="btn btn-secondary">View Research</a>
             </div>
-        </section>
-    </main>
+            <div class="hero-social">
+                {% include social.html %}
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="{{ '/assets/images/ibnu_portrait_2_compress.png' | relative_url }}" alt="Portrait of {{ site.author.name }}">
+        </div>
+    </div>
+</section>
 
-    <div id="footer-placeholder"></div>
-
-    <!-- Main JavaScript -->
-    <script src="/js/main.js"></script>
-</body>
-
-</html>
+<section id="focus" class="section bg-light">
+    <div class="container">
+        <div class="section-title">
+            <h2>Research Focus</h2>
+            <div class="underline"></div>
+        </div>
+        <div class="theme-grid">
+            {%- for t in site.data.research.themes %}
+            <div class="theme-card">
+                <h3><i class="{{ t.icon }}"></i> {{ t.title }}</h3>
+                <p>{{ t.text }}</p>
+            </div>
+            {%- endfor %}
+        </div>
+    </div>
+</section>
