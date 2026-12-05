@@ -1,44 +1,91 @@
 ---
-hero: true
 ---
-<section id="home" class="hero section">
-    <div class="container hero-container">
-        <div class="hero-content">
-            <p class="greeting">Hello, I'm</p>
-            <h1 class="hero-title">{{ site.author.name }}</h1>
-            <h2 class="hero-subtitle">{{ site.author.role }}</h2>
-            <p class="hero-description">
-                I work on making AI efficient across the whole computing stack: from lightweight
-                algorithms, to deployment on edge GPUs (NVIDIA Jetson, TensorRT), down to FPGA
-                accelerators and hardware architecture.
+{%- assign r = site.data.research -%}
+<section class="hero">
+    <div class="wrap">
+        <div class="hero-main">
+            <div class="hero-id">
+                <img class="avatar" src="{{ '/assets/images/ibnu_portrait_2_compress.png' | relative_url }}" alt="Portrait of {{ site.author.name }}" width="72" height="72">
+                <p>Lecturer · Electronics Engineering<br>PENS, Surabaya</p>
+            </div>
+            <h1>{{ site.author.name }}</h1>
+            <p class="lead">
+                Making AI efficient across the whole computing stack: from lightweight algorithms,
+                to edge GPUs (NVIDIA Jetson, TensorRT), down to FPGA accelerators and hardware architecture.
             </p>
-            <div class="hero-buttons">
-                <a href="{{ site.author.cv_url }}" class="btn btn-primary" target="_blank" rel="noopener"><i class="fas fa-file-download"></i> Download CV</a>
-                <a href="{{ '/research/' | relative_url }}" class="btn btn-secondary">View Research</a>
+            <div class="actions">
+                <a href="{{ site.author.cv_url }}" class="btn btn-primary" target="_blank" rel="noopener">download_cv.pdf</a>
+                <a href="{{ '/research/' | relative_url }}" class="btn">view research →</a>
             </div>
-            <div class="hero-social">
-                {% include social.html %}
-            </div>
+            {% include social.html %}
         </div>
-        <div class="hero-image">
-            <img src="{{ '/assets/images/ibnu_portrait_2_compress.png' | relative_url }}" alt="Portrait of {{ site.author.name }}">
+
+        <div class="stack-wrap">
+            <p class="stack-caption" id="stack-caption">// the stack I work on</p>
+            <ol class="stack" aria-labelledby="stack-caption">
+                {%- for s in r.stack %}
+                <li class="{% if s.highlight %}is-current{% endif %}{% if s.planned %}is-planned{% endif %}">
+                    <span class="name">{{ s.name }}</span>
+                    <span class="detail">{{ s.detail }}</span>
+                </li>
+                {%- endfor %}
+            </ol>
         </div>
     </div>
 </section>
 
-<section id="focus" class="section bg-light">
-    <div class="container">
-        <div class="section-title">
-            <h2>Research Focus</h2>
-            <div class="underline"></div>
+<section class="section">
+    <div class="wrap">
+        <p class="eyebrow">01 / research</p>
+        <div class="section-head">
+            <h2 class="title">Research focus</h2>
+            <a href="{{ '/research/' | relative_url }}" class="mono">grants &amp; projects →</a>
         </div>
-        <div class="theme-grid">
-            {%- for t in site.data.research.themes %}
-            <div class="theme-card">
-                <h3><i class="{{ t.icon }}"></i> {{ t.title }}</h3>
+        <div class="cells cells-4">
+            {%- for t in r.themes %}
+            <div class="cell{% if t.highlight %} is-current{% endif %}">
+                <div class="tag">{{ t.layer }}</div>
+                <h3>{{ t.title }}</h3>
                 <p>{{ t.text }}</p>
             </div>
             {%- endfor %}
         </div>
+    </div>
+</section>
+
+{%- assign featured = r.grants | where: "featured", true | first %}
+{%- if featured %}
+<section class="section now">
+    <div class="wrap">
+        <p class="eyebrow">02 / now</p>
+        <div class="now-head">
+            <h2>{{ featured.title }}</h2>
+            <span class="mono muted">{{ featured.role }} · {{ featured.years }}</span>
+        </div>
+        <p>{{ featured.summary }}</p>
+    </div>
+</section>
+{%- endif %}
+
+<section class="section">
+    <div class="wrap">
+        <p class="eyebrow">03 / publications</p>
+        <div class="section-head">
+            <h2 class="title">Selected publications</h2>
+            <a href="{{ '/publications/' | relative_url }}" class="mono">all →</a>
+        </div>
+        <ul class="rows">
+            {%- for pub in site.data.publications limit: 3 %}
+            <li>
+                <span class="key">{{ pub.year }}</span>
+                <div>
+                    <div class="item-title">{{ pub.title }}</div>
+                    <div class="meta">
+                        {%- for l in pub.links %}{% unless forloop.first %} · {% endunless %}<a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.label | downcase }}</a>{% endfor %}
+                    </div>
+                </div>
+            </li>
+            {%- endfor %}
+        </ul>
     </div>
 </section>

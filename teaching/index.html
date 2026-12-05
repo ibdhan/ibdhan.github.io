@@ -1,32 +1,29 @@
 ---
 title: Teaching
 description: Courses taught by Ibnu Cipta Ramadhan at Politeknik Elektronika Negeri Surabaya (PENS).
-body_class: page-teaching
 ---
-<section id="teaching" class="teaching section">
-    <div class="container">
-        <div class="section-title">
-            <h1>Teaching</h1>
-            <div class="underline"></div>
-            <p class="section-subtitle">Courses at Politeknik Elektronika Negeri Surabaya (PENS).</p>
-        </div>
+<section class="page-head">
+    <div class="wrap">
+        <p class="eyebrow">/teaching</p>
+        <h1 class="page-title">Teaching</h1>
+        <p class="lead">Courses at Politeknik Elektronika Negeri Surabaya (PENS).</p>
+    </div>
+</section>
 
-        <div class="timeline-container">
-            {%- for sem in site.data.teaching %}
-            <div class="timeline-year">
-                <h3>{{ sem.term }}</h3>
-                <div class="timeline-list">
-                    {%- for c in sem.courses %}
-                    <div class="timeline-item">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content">
-                            <h4>{% if c.code and c.code != "" %}{{ c.code }} - {% endif %}{{ c.name }}</h4>
-                        </div>
-                    </div>
-                    {%- endfor %}
-                </div>
-            </div>
-            {%- endfor %}
+<section class="section">
+    <div class="wrap">
+        {%- for sem in site.data.teaching %}
+        <div class="term">
+            <h2>{{ sem.term }}</h2>
+            <ul class="rows" style="--key: 96px">
+                {%- for c in sem.courses %}
+                <li>
+                    <span class="key">{% if c.code and c.code != "" %}{{ c.code }}{% else %}&nbsp;{% endif %}</span>
+                    <div class="item-title">{{ c.name }}</div>
+                </li>
+                {%- endfor %}
+            </ul>
         </div>
+        {%- endfor %}
     </div>
 </section>

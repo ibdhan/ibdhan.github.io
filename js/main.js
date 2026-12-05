@@ -1,14 +1,16 @@
-// main.js: header/footer are now rendered by Jekyll; only the mobile nav toggle lives here.
+// Theme toggle: the initial theme is set in <head> (saved choice, else system preference).
 document.addEventListener('DOMContentLoaded', () => {
-    const toggle = document.querySelector('.mobile-nav-toggle');
-    const menu = document.querySelector('.nav-menu');
-    if (!toggle || !menu) return;
+    const root = document.documentElement;
+    const button = document.querySelector('.theme-toggle');
+    if (!button) return;
 
-    toggle.addEventListener('click', () => {
-        const open = menu.classList.toggle('active');
-        toggle.setAttribute('aria-expanded', String(open));
-        const icon = toggle.querySelector('i');
-        icon.classList.toggle('fa-bars', !open);
-        icon.classList.toggle('fa-times', open);
+    const sync = () => button.setAttribute('aria-pressed', String(root.getAttribute('data-theme') === 'dark'));
+    sync();
+
+    button.addEventListener('click', () => {
+        const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        root.setAttribute('data-theme', next);
+        try { localStorage.setItem('theme', next); } catch (e) { /* private mode */ }
+        sync();
     });
 });

@@ -1,37 +1,37 @@
 ---
 title: Publications
 description: Journal and conference publications by Ibnu Cipta Ramadhan, with links to Google Scholar, SINTA, and ORCID.
-body_class: page-publications
 ---
-<section id="publications" class="publications section bg-light">
-    <div class="container">
-        <div class="section-title">
-            <h1>Publications</h1>
-            <div class="underline"></div>
-            <p class="section-subtitle">
-                Full and up-to-date list:
-                <a href="{{ site.author.links.scholar }}" target="_blank" rel="noopener">Google Scholar</a> ·
-                <a href="{{ site.author.links.sinta }}" target="_blank" rel="noopener">SINTA</a> ·
-                <a href="{{ site.author.links.orcid }}" target="_blank" rel="noopener">ORCID</a>
-            </p>
-        </div>
+{%- assign l = site.author.links -%}
+<section class="page-head">
+    <div class="wrap">
+        <p class="eyebrow">/publications</p>
+        <h1 class="page-title">Publications</h1>
+        <p class="lead">
+            Full and up-to-date list on
+            <a href="{{ l.scholar }}" target="_blank" rel="noopener">Google Scholar</a>,
+            <a href="{{ l.sinta }}" target="_blank" rel="noopener">SINTA</a>, and
+            <a href="{{ l.orcid }}" target="_blank" rel="noopener">ORCID</a>.
+        </p>
+    </div>
+</section>
 
-        <div class="publications-list">
+<section class="section">
+    <div class="wrap">
+        <ul class="rows">
             {%- for pub in site.data.publications %}
-            <div class="publication-item">
-                <div class="pub-year">{{ pub.year }}</div>
-                <div class="pub-details">
-                    <h3 class="pub-title">{{ pub.title }}</h3>
-                    <p class="pub-authors">{{ pub.authors }}</p>
-                    <p class="pub-venue">{{ pub.venue }}</p>
-                    <div class="pub-links">
-                        {%- for l in pub.links %}
-                        <a href="{{ l.url }}" target="_blank" rel="noopener" class="pub-link"><i class="{{ l.icon }}"></i> {{ l.label }}</a>
-                        {%- endfor %}
+            <li>
+                <span class="key">{{ pub.year }}</span>
+                <div>
+                    <div class="item-title">{{ pub.title }}</div>
+                    <p class="authors">{{ pub.authors }}</p>
+                    <p class="desc">{{ pub.venue }}</p>
+                    <div class="meta">
+                        {%- for link in pub.links %}{% unless forloop.first %} · {% endunless %}<a href="{{ link.url }}" target="_blank" rel="noopener">{{ link.label | downcase }}</a>{% endfor %}
                     </div>
                 </div>
-            </div>
+            </li>
             {%- endfor %}
-        </div>
+        </ul>
     </div>
 </section>

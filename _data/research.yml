@@ -1,21 +1,29 @@
-# Research themes (shown as cards on Home/Research) ----------------------------
+# The computing stack shown on Home (top to bottom). highlight = current focus.
+stack:
+  - { name: Algorithm, detail: "compression · lightweight CNN" }
+  - { name: Deployment, detail: "Jetson · TensorRT" }
+  - { name: FPGA, detail: "PYNQ-Z2 · Verilog", highlight: true }
+  - { name: Architecture, detail: "accelerator design", planned: true }
+
+# Research themes (Home, About, Research), ordered along the stack.
 themes:
-  - icon: fas fa-microchip
-    title: FPGA & Hardware Acceleration
-    text: >-
-      Designing resource-efficient accelerators for CNNs on low-cost FPGAs (PYNQ-Z2),
-      and exploring hardware architectures for point-cloud networks such as Point-GNN.
-  - icon: fas fa-bolt
-    title: Edge AI Deployment
-    text: >-
-      Bringing deep models to embedded GPUs (NVIDIA Jetson) with TensorRT: quantization,
-      pruning, and latency-aware optimization for real-time inference.
-  - icon: fas fa-layer-group
+  - layer: L4
     title: Efficient Deep Learning
     text: >-
       Lightweight network design and model compression that keep accuracy while cutting
       compute, memory, and energy.
-  - icon: fas fa-cube
+  - layer: L3
+    title: Edge AI Deployment
+    text: >-
+      Bringing deep models to embedded GPUs (NVIDIA Jetson) with TensorRT: quantization,
+      pruning, and latency-aware optimization for real-time inference.
+  - layer: L2
+    highlight: true
+    title: FPGA & Hardware Acceleration
+    text: >-
+      Designing resource-efficient accelerators for CNNs on low-cost FPGAs (PYNQ-Z2),
+      and exploring hardware architectures for point-cloud networks such as Point-GNN.
+  - layer: APP
     title: 3D Perception
     text: >-
       LiDAR-based 3D object detection for autonomous vehicles, including graph neural
@@ -27,6 +35,7 @@ grants:
   - years: "2026"
     title: "Resource-Efficient CNN Acceleration on FPGA"
     role: PI
+    featured: true  # shown under "now" on Home
     summary: >-
       Lightweight CNN inference on a low-cost FPGA (PYNQ-Z2), co-designing the network and the
       accelerator to fit tight on-chip resources. Next step: accelerating point-cloud networks

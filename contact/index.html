@@ -1,39 +1,32 @@
 ---
 title: Contact
 description: How to reach Ibnu Cipta Ramadhan for research collaboration, student supervision, or industry projects.
-body_class: page-contact
 ---
 {%- assign l = site.author.links -%}
-<section id="contact" class="section">
-    <div class="container">
-        <div class="section-title">
-            <h1>Contact</h1>
-            <div class="underline"></div>
-            <p class="section-subtitle">
-                Open to research collaboration on efficient AI and FPGA acceleration, student projects,
-                and industry partnerships.
-            </p>
-        </div>
+<section class="page-head">
+    <div class="wrap">
+        <p class="eyebrow">/contact</p>
+        <h1 class="page-title">Contact</h1>
+        <p class="lead">Open to research collaboration on efficient AI and FPGA acceleration, student projects, and industry partnerships.</p>
+    </div>
+</section>
 
-        <div class="contact-grid">
-            <div class="contact-card">
-                <h3><i class="fas fa-envelope"></i> Email</h3>
-                <p>{{ site.author.email_display }}</p>
+<section class="section">
+    <div class="wrap">
+        <div class="cells">
+            <div class="cell">
+                <div class="tag">email</div>
+                <h3>{{ site.author.email_display }}</h3>
+                <p>Best for collaboration and student inquiries.</p>
             </div>
-            <div class="contact-card">
-                <h3><i class="fas fa-map-marker-alt"></i> Office</h3>
-                <p>{{ site.author.office }}</p>
+            <div class="cell">
+                <div class="tag">office</div>
+                <h3>Gedung D4, Room D305</h3>
+                <p>Politeknik Elektronika Negeri Surabaya (PENS), Surabaya, Indonesia</p>
             </div>
-            <div class="contact-card">
-                <h3><i class="fab fa-linkedin"></i> LinkedIn</h3>
-                <p><a href="{{ l.linkedin }}" target="_blank" rel="noopener">Ibnu Cipta Ramadhan</a></p>
-            </div>
-            <div class="contact-card">
-                <h3><i class="fab fa-github"></i> GitHub</h3>
-                <p><a href="{{ l.github }}" target="_blank" rel="noopener">github.com/ibdhan</a></p>
-            </div>
-            <div class="contact-card">
-                <h3><i class="fas fa-graduation-cap"></i> Scholar profiles</h3>
+            <div class="cell">
+                <div class="tag">profiles</div>
+                <h3><a href="{{ l.linkedin }}" target="_blank" rel="noopener">LinkedIn</a> · <a href="{{ l.github }}" target="_blank" rel="noopener">GitHub</a></h3>
                 <p>
                     <a href="{{ l.scholar }}" target="_blank" rel="noopener">Google Scholar</a> ·
                     <a href="{{ l.sinta }}" target="_blank" rel="noopener">SINTA</a> ·

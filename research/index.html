@@ -1,42 +1,48 @@
 ---
 title: Research
 description: Research themes and grants of Ibnu Cipta Ramadhan, from efficient deep learning and edge AI to FPGA acceleration and 3D perception.
-body_class: page-research
 ---
-<section id="research" class="research section bg-light">
-    <div class="container">
-        <div class="section-title">
-            <h1>Research</h1>
-            <div class="underline"></div>
-        </div>
+<section class="page-head">
+    <div class="wrap">
+        <p class="eyebrow">/research</p>
+        <h1 class="page-title">Research</h1>
+        <p class="lead">Making deep learning efficient layer by layer: algorithms, edge deployment, FPGA acceleration, and hardware architecture.</p>
+    </div>
+</section>
 
-        <div class="theme-grid">
+<section class="section">
+    <div class="wrap">
+        <p class="eyebrow">01 / themes</p>
+        <h2 class="title" style="margin-bottom: 24px">Research themes</h2>
+        <div class="cells cells-4">
             {%- for t in site.data.research.themes %}
-            <div class="theme-card">
-                <h3><i class="{{ t.icon }}"></i> {{ t.title }}</h3>
+            <div class="cell{% if t.highlight %} is-current{% endif %}">
+                <div class="tag">{{ t.layer }}</div>
+                <h3>{{ t.title }}</h3>
                 <p>{{ t.text }}</p>
             </div>
             {%- endfor %}
         </div>
+    </div>
+</section>
 
-        <h2 class="subsection-title">Grants &amp; Projects</h2>
-        <div class="research-list-container">
+<section class="section">
+    <div class="wrap">
+        <p class="eyebrow">02 / grants</p>
+        <h2 class="title" style="margin-bottom: 24px">Grants &amp; projects</h2>
+        <ul class="rows wide">
             {%- for g in site.data.research.grants %}
-            <div class="research-list-item">
-                <div class="research-meta">
-                    <span class="research-year">{{ g.years }}</span>
-                </div>
-                <div class="research-details">
-                    <h3 class="research-title">{{ g.title }}</h3>
-                    <div class="research-info">
-                        <p class="research-role"><strong>Role:</strong> {{ g.role }}</p>
-                        {%- if g.pi %}<p class="research-leader"><strong>PI:</strong> {{ g.pi }}</p>{% endif %}
-                        {%- if g.funder %}<p class="research-leader"><strong>Funding:</strong> {{ g.funder }}</p>{% endif %}
+            <li>
+                <span class="key">{{ g.years }}</span>
+                <div>
+                    <div class="item-title">{{ g.title }}{% if g.role == "PI" %}<span class="badge">PI</span>{% endif %}</div>
+                    <div class="meta">
+                        {%- if g.role != "PI" %}Role: <strong>{{ g.role }}</strong>{% if g.pi %} · PI: {{ g.pi }}{% endif %}{% else %}Principal Investigator{% endif -%}
                     </div>
-                    {%- if g.summary %}<p class="research-summary">{{ g.summary }}</p>{% endif %}
+                    {%- if g.summary %}<p class="desc">{{ g.summary }}</p>{% endif %}
                 </div>
-            </div>
+            </li>
             {%- endfor %}
-        </div>
+        </ul>
     </div>
 </section>

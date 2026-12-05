@@ -1,74 +1,89 @@
 ---
 title: About
 description: Biography, research interests, experience, and education of Ibnu Cipta Ramadhan, lecturer at PENS.
-body_class: page-about
 ---
-<section id="resume" class="section">
-    <div class="container">
+<section class="page-head">
+    <div class="wrap">
+        <p class="eyebrow">/about</p>
+        <h1 class="page-title">{{ site.author.name }}</h1>
+        <p class="lead">{{ site.author.role }}</p>
+    </div>
+</section>
 
-        <div class="resume-header">
-            <div class="resume-bio">
-                <h1>{{ site.author.name }}</h1>
-                <p class="resume-tagline">{{ site.author.role }}</p>
-                <p>
-                    I am a lecturer in Electronics Engineering at Politeknik Elektronika Negeri Surabaya (PENS).
-                    My research follows the AI computing stack, making deep learning efficient layer by layer:
-                    lightweight model design and compression, deployment on embedded GPUs such as NVIDIA Jetson
-                    with TensorRT, and, increasingly, FPGA accelerators and the hardware architectures beneath them.
-                </p>
-                <p>
-                    I came to this from two directions. At Institut Teknologi Bandung I worked on LiDAR-based 3D
-                    object detection for an autonomous tram, where real-time constraints on embedded hardware
-                    shaped every design decision. Before that, several years as an IoT hardware engineer in
-                    industry taught me to build systems that ship. I currently lead a grant on resource-efficient
-                    CNN acceleration on FPGA.
-                </p>
+<section class="section">
+    <div class="wrap bio">
+        <img class="bio-photo" src="{{ '/assets/images/ibnu_portrait_2_compress.png' | relative_url }}" alt="Portrait of {{ site.author.name }}" width="200" height="250">
+        <div class="bio-text">
+            <p>
+                I am a lecturer in Electronics Engineering at Politeknik Elektronika Negeri Surabaya (PENS).
+                My research follows the AI computing stack, making deep learning efficient layer by layer:
+                lightweight model design and compression, deployment on embedded GPUs such as NVIDIA Jetson
+                with TensorRT, and, increasingly, FPGA accelerators and the hardware architectures beneath them.
+            </p>
+            <p>
+                I came to this from two directions. At Institut Teknologi Bandung I worked on LiDAR-based 3D
+                object detection for an autonomous tram, where real-time constraints on embedded hardware
+                shaped every design decision. Before that, several years as an IoT hardware engineer in
+                industry taught me to build systems that ship. I currently lead a grant on resource-efficient
+                CNN acceleration on FPGA.
+            </p>
+            <div class="actions">
+                <a href="{{ site.author.cv_url }}" class="btn btn-primary" target="_blank" rel="noopener">download_cv.pdf</a>
             </div>
-            <div class="resume-download">
-                <a href="{{ site.author.cv_url }}" class="btn btn-primary" target="_blank" rel="noopener">
-                    <i class="fas fa-file-download"></i> Download CV
-                </a>
-            </div>
+            {% include social.html %}
         </div>
+    </div>
+</section>
 
-        <div class="resume-section">
-            <h3><i class="fas fa-microscope"></i> Research Interests</h3>
-            <div class="theme-grid">
-                {%- for t in site.data.research.themes %}
-                <div class="theme-card">
-                    <h4><i class="{{ t.icon }}"></i> {{ t.title }}</h4>
-                    <p>{{ t.text }}</p>
-                </div>
-                {%- endfor %}
+<section class="section">
+    <div class="wrap">
+        <p class="eyebrow">01 / interests</p>
+        <h2 class="title" style="margin-bottom: 24px">Research interests</h2>
+        <div class="cells cells-4">
+            {%- for t in site.data.research.themes %}
+            <div class="cell{% if t.highlight %} is-current{% endif %}">
+                <div class="tag">{{ t.layer }}</div>
+                <h3>{{ t.title }}</h3>
+                <p>{{ t.text }}</p>
             </div>
+            {%- endfor %}
         </div>
+    </div>
+</section>
 
-        <div class="resume-section">
-            <h3><i class="fas fa-briefcase"></i> Professional Experience</h3>
+<section class="section">
+    <div class="wrap">
+        <p class="eyebrow">02 / experience</p>
+        <h2 class="title" style="margin-bottom: 24px">Professional experience</h2>
+        <ul class="rows wide">
             {%- for e in site.data.experience %}
-            <div class="resume-item">
-                <div class="resume-date">{{ e.dates }}</div>
-                <div class="resume-content">
-                    <h3>{{ e.title }}</h3>
-                    <span class="resume-org">{{ e.org }}</span>
+            <li>
+                <span class="key">{{ e.dates }}</span>
+                <div>
+                    <div class="item-title">{{ e.title }}</div>
+                    <div class="meta">{{ e.org }}</div>
                 </div>
-            </div>
+            </li>
             {%- endfor %}
-        </div>
+        </ul>
+    </div>
+</section>
 
-        <div class="resume-section">
-            <h3><i class="fas fa-graduation-cap"></i> Education</h3>
+<section class="section">
+    <div class="wrap">
+        <p class="eyebrow">03 / education</p>
+        <h2 class="title" style="margin-bottom: 24px">Education</h2>
+        <ul class="rows wide">
             {%- for ed in site.data.education %}
-            <div class="resume-item">
-                <div class="resume-date">{{ ed.dates }}</div>
-                <div class="resume-content">
-                    <h3>{{ ed.degree }}</h3>
-                    <span class="resume-org">{{ ed.org }}</span>
-                    {%- if ed.note %}<p>{{ ed.note }}</p>{% endif %}
+            <li>
+                <span class="key">{{ ed.dates }}</span>
+                <div>
+                    <div class="item-title">{{ ed.degree }}</div>
+                    <div class="meta">{{ ed.org }}</div>
+                    {%- if ed.note %}<p class="desc">{{ ed.note }}</p>{% endif %}
                 </div>
-            </div>
+            </li>
             {%- endfor %}
-        </div>
-
+        </ul>
     </div>
 </section>
