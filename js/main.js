@@ -4,7 +4,12 @@ document.addEventListener('DOMContentLoaded', () => {
     const button = document.querySelector('.theme-toggle');
     if (!button) return;
 
-    const sync = () => button.setAttribute('aria-pressed', String(root.getAttribute('data-theme') === 'dark'));
+    const barColor = document.querySelector('meta[name="theme-color"]');
+    const sync = () => {
+        const dark = root.getAttribute('data-theme') === 'dark';
+        button.setAttribute('aria-pressed', String(dark));
+        if (barColor) barColor.setAttribute('content', dark ? '#0D1110' : '#F7F8F6');
+    };
     sync();
 
     button.addEventListener('click', () => {

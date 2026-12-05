@@ -44,6 +44,10 @@ defaults:
       layout: default
       image: /assets/images/ibnu_portrait_2_compress.png
 
+# No gem theme: the site has its own layout/CSS. Without this, GitHub Pages adds
+# jekyll-theme-primer and publishes an unused assets/css/style.css (~130 KB).
+theme: null
+
 plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
