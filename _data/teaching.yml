@@ -1,14 +1,14 @@
 # Teaching by semester, newest first.
 - term: "2026/2027 - Semester 1"
-  courses:  # course codes to be filled in later
-    - { code: "", name: "Prak. VLSI & Piranti Terprogram" }
-    - { code: "", name: "Prak. IoT & Jaringan Sensor" }
-    - { code: "", name: "Prak. Pengolahan Sinyal" }
-    - { code: "", name: "Fisika Dasar" }
-    - { code: "", name: "Prak. Fisika Dasar" }
-    - { code: "", name: "Prak. Fisika & Elektromagnet" }
-    - { code: "", name: "Gambar Teknik" }
-    - { code: "", name: "Workshop Gambar Teknik" }
+  courses:
+    - { code: "", name: "Prak. VLSI & Piranti Terprogram" }  # code not found yet
+    - { code: TE045109, name: "Prak. IoT & Jaringan Sensor" }
+    - { code: TE045107, name: "Prak. Pengolahan Sinyal" }
+    - { code: TI26047407, name: "Fisika Dasar" }
+    - { code: TI26047408, name: "Prak. Fisika Dasar" }
+    - { code: TE041108, name: "Prak. Fisika & Elektromagnet" }
+    - { code: TE03116, name: "Gambar Teknik" }
+    - { code: TE041106, name: "Workshop Gambar Teknik" }
 
 - term: "2025/2026 - Semester 2"
   courses:
