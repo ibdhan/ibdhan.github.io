@@ -1,8 +1,14 @@
 # Teaching by semester, newest first.
-- term: "[TODO] 2026/2027 - Semester 1"
-  courses:
-    - { code: "[TODO]", name: "VLSI & Piranti Terprogram" }
-    - { code: "[TODO]", name: "Prak. VLSI & FPGA" }
+- term: "2026/2027 - Semester 1"
+  courses:  # course codes to be filled in later
+    - { code: "", name: "Prak. VLSI & Piranti Terprogram" }
+    - { code: "", name: "Prak. IoT & Jaringan Sensor" }
+    - { code: "", name: "Prak. Pengolahan Sinyal" }
+    - { code: "", name: "Fisika Dasar" }
+    - { code: "", name: "Prak. Fisika Dasar" }
+    - { code: "", name: "Prak. Fisika & Elektromagnet" }
+    - { code: "", name: "Gambar Teknik" }
+    - { code: "", name: "Workshop Gambar Teknik" }
 
 - term: "2025/2026 - Semester 2"
   courses:
