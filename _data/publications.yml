@@ -1,4 +1,19 @@
 # Publications, newest first. Author lists keep citation format; wrap own name in <strong>.
+# selected: true = shown under "Selected publications" on Home.
+- year: 2026
+  title: "Modeling and Control Design of Industrial HVAC Systems based on Energy Efficient Control"
+  authors: "B. Sumantri, M. Faqidin, <strong>I. C. Ramadhan</strong>, A. H. Alasiry, and N. Tamami"
+  venue: "<em>2026 International Electronics Symposium (IES)</em>, pp. 1–8."
+  links:
+    - { label: DOI, url: "https://doi.org/10.1109/IES71033.2026.11702665" }
+
+- year: 2026
+  title: "Strengthening Local Aquaculture Management in a Group of Vannamei Shrimp Farmers through an MQTT-Based Early Warning System for Water Quality Monitoring"
+  authors: "N. H. Hari, A. K. Umam, <strong>I. C. Ramadhan</strong>, B. E. Fathorrasi, R. L. Nisa, S. U. Disawa, et al."
+  venue: "<em>PERDIKAN (Journal of Community Engagement)</em>, vol. 8, no. 1, pp. 1–15, 2026."
+  links:
+    - { label: DOI, url: "https://doi.org/10.19105/pjce.v8i1.23261" }
+
 - year: 2025
   title: "Implementasi Media Informasi Berbasis Running Text untuk Meningkatkan Efisiensi dan Efektivitas Penyampaian Informasi di Kelurahan Keputih"
   authors: "N. Tamami, <strong>I. C. Ramadhan</strong>, K. Alfathdyanto, Madyono, H. Hermawan, H. M. Rosalinda, A. W. R. Gusti, and W. Trisniani"
@@ -7,6 +22,7 @@
     - { label: DOI, url: "https://doi.org/10.25047/j-dinamika.v10i2.5625" }
 
 - year: 2025
+  selected: true
   title: "YOLOv11-Based Detection of Indonesian Traffic Signs: Transfer Learning vs. From-Scratch Training"
   authors: "<strong>I. C. Ramadhan</strong>, A. Hendriawan, and H. Oktavianto"
   venue: "<em>Journal of Applied Informatics and Computing (JAIC)</em>, vol. 9, no. 4, pp. 1363–1373, Aug. 2025."
@@ -15,6 +31,7 @@
     - { label: DOI, url: "https://doi.org/10.30871/jaic.v9i4.9718" }
 
 - year: 2023
+  selected: true
   title: "Towards Real-Time Graph Neural Network-Based 3D Object Detection for Autonomous Vehicles"
   authors: "<strong>I. C. Ramadhan</strong>, B. R. Trilaksono, and E. M. I. Hidayat"
   venue: "<em>2023 19th IEEE International Colloquium on Signal Processing &amp; Its Applications (CSPA)</em>, Kedah, Malaysia: IEEE, pp. 105–110."

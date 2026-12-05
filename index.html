@@ -5,7 +5,7 @@
     <div class="wrap">
         <div class="hero-main">
             <div class="hero-id">
-                <img class="avatar" src="{{ '/assets/images/ibnu_portrait_2_compress.png' | relative_url }}" alt="Portrait of {{ site.author.name }}" width="72" height="72">
+                <img class="avatar" src="{{ '/assets/images/ibnu_portrait_400.webp' | relative_url }}" alt="Portrait of {{ site.author.name }}" width="72" height="72">
                 <p>Lecturer · Electronics Engineering<br>PENS, Surabaya</p>
             </div>
             <h1>{{ site.author.name }}</h1>
@@ -75,7 +75,8 @@
             <a href="{{ '/publications/' | relative_url }}" class="mono">all →</a>
         </div>
         <ul class="rows">
-            {%- for pub in site.data.publications limit: 3 %}
+            {%- assign selected = site.data.publications | where: "selected", true %}
+            {%- for pub in selected %}
             <li>
                 <span class="key">{{ pub.year }}</span>
                 <div>

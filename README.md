@@ -16,29 +16,27 @@ Built with [Jekyll](https://jekyllrb.com/) and deployed natively by GitHub Pages
 | `_includes/` | `head`, `header`, `footer`, `social` partials |
 | `_layouts/default.html` | Page shell |
 | `*/index.html` | Page templates (About, Research, Publications, Teaching, Contact) |
-| `css/style.css` | Styles |
+| `css/style.css` | "Silicon Stack" theme (IBM Plex, light/dark) |
+| `js/main.js` | Dark-mode toggle |
 
-To add a publication, course, or grant, edit the matching file in `_data/`; no HTML needed.
+## Editing content
+
+Edit the matching file in `_data/`; no HTML needed.
+
+- **Publication:** add an entry at the top of `publications.yml`. Add `selected: true` to show it on Home.
+- **Grant:** add to `grants` in `research.yml`. The one marked `featured: true` appears under "now" on Home.
+- **Course:** add a semester at the top of `teaching.yml` (leave `code: ""` if unknown).
+- **Stack diagram / research themes:** `stack` and `themes` in `research.yml`.
 
 ## Preview
 
-**Quick preview (Node, no Ruby).** Renders the templates with liquidjs and rebuilds on every
-page load. Approximate: SEO tags are stubbed and the sitemap is not generated.
+Requires Ruby 3.3 with DevKit ([RubyInstaller](https://rubyinstaller.org/)).
 
 ```sh
-cd tools/preview
-npm install        # once
-npm run preview    # http://localhost:4010
+bundle install                 # once
+bundle exec jekyll serve       # http://localhost:4000
 ```
 
-**Exact build (GitHub Codespaces).** Real Jekyll in the cloud, nothing installed locally.
-Push the branch, then on GitHub: *Code → Codespaces → Create codespace on &lt;branch&gt;*.
-The `.devcontainer/` config installs the gems; then run:
-
-```sh
-bundle exec jekyll serve --livereload
-```
-
-Port 4000 opens in a preview tab. Stop the codespace when done to save free-tier hours.
+Stop the server (Ctrl+C) before switching branches; it can lock folders on Windows/OneDrive.
 
 The pre-Jekyll version of the site is preserved at tag `v1`.

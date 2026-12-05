@@ -12,7 +12,7 @@ description: Biography, research interests, experience, and education of Ibnu Ci
 
 <section class="section">
     <div class="wrap bio">
-        <img class="bio-photo" src="{{ '/assets/images/ibnu_portrait_2_compress.png' | relative_url }}" alt="Portrait of {{ site.author.name }}" width="200" height="250">
+        <img class="bio-photo" src="{{ '/assets/images/ibnu_portrait_400.webp' | relative_url }}" alt="Portrait of {{ site.author.name }}" width="200" height="250">
         <div class="bio-text">
             <p>
                 I am a lecturer in Electronics Engineering at Politeknik Elektronika Negeri Surabaya (PENS).
@@ -38,7 +38,7 @@ description: Biography, research interests, experience, and education of Ibnu Ci
 <section class="section">
     <div class="wrap">
         <p class="eyebrow">01 / interests</p>
-        <h2 class="title" style="margin-bottom: 24px">Research interests</h2>
+        <h2 class="title spaced">Research interests</h2>
         <div class="cells cells-4">
             {%- for t in site.data.research.themes %}
             <div class="cell{% if t.highlight %} is-current{% endif %}">
@@ -54,7 +54,7 @@ description: Biography, research interests, experience, and education of Ibnu Ci
 <section class="section">
     <div class="wrap">
         <p class="eyebrow">02 / experience</p>
-        <h2 class="title" style="margin-bottom: 24px">Professional experience</h2>
+        <h2 class="title spaced">Professional experience</h2>
         <ul class="rows wide">
             {%- for e in site.data.experience %}
             <li>
@@ -72,7 +72,7 @@ description: Biography, research interests, experience, and education of Ibnu Ci
 <section class="section">
     <div class="wrap">
         <p class="eyebrow">03 / education</p>
-        <h2 class="title" style="margin-bottom: 24px">Education</h2>
+        <h2 class="title spaced">Education</h2>
         <ul class="rows wide">
             {%- for ed in site.data.education %}
             <li>

@@ -236,6 +236,10 @@ p {
     margin-bottom: 24px;
 }
 
+.title.spaced {
+    margin-bottom: 24px;
+}
+
 .subtitle {
     font-size: 20px;
     font-weight: 600;
@@ -477,6 +481,14 @@ p {
     --key: 170px;
 }
 
+.rows.courses {
+    --key: 96px;
+}
+
+.rows.no-key > li {
+    grid-template-columns: minmax(0, 1fr);
+}
+
 .rows .key {
     font-family: var(--mono);
     font-size: 14px;
@@ -653,6 +665,20 @@ p {
 
     .stack li:nth-child(n) {
         margin-left: 0;
+    }
+
+    /* Comfortable touch targets (~44px) */
+    .nav a {
+        padding: 12px 0;
+    }
+
+    .theme-toggle {
+        width: 44px;
+        height: 44px;
+    }
+
+    .links a {
+        padding: 8px 0;
     }
 
     .bio-photo {

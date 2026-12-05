@@ -5,6 +5,3 @@ _site/
 .bundle/
 vendor/
 Gemfile.lock
-tools/preview/node_modules/
-tools/preview/_out/
-tools/preview/package-lock.json

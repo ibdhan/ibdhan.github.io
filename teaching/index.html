@@ -15,10 +15,11 @@ description: Courses taught by Ibnu Cipta Ramadhan at Politeknik Elektronika Neg
         {%- for sem in site.data.teaching %}
         <div class="term">
             <h2>{{ sem.term }}</h2>
-            <ul class="rows" style="--key: 96px">
+            {%- assign coded = sem.courses | where_exp: "c", "c.code != ''" %}
+            <ul class="rows courses{% if coded.size == 0 %} no-key{% endif %}">
                 {%- for c in sem.courses %}
                 <li>
-                    <span class="key">{% if c.code and c.code != "" %}{{ c.code }}{% else %}&nbsp;{% endif %}</span>
+                    {%- if coded.size > 0 %}<span class="key">{{ c.code }}</span>{% endif %}
                     <div class="item-title">{{ c.name }}</div>
                 </li>
                 {%- endfor %}

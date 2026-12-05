@@ -75,5 +75,6 @@ grants:
     role: Researcher
     pi: "Prof. Dr. Ir. Bambang Riyanto Trilaksono"
     summary: >-
-      LiDAR-based 3D object detection for the tram's perception stack; basis of my M.Sc. thesis on
-      real-time graph-neural-network 3D detection, deployed with TensorRT.
+      LiDAR-based 3D object detection for the tram's perception system, deployed with TensorRT.
+      Basis of my M.Sc. thesis, "LiDAR-Based Three-Dimensional Object Detection for Autonomous
+      Tram Perception System".
