@@ -1,7 +1,7 @@
 # Teaching by semester, newest first.
 - term: "2026/2027 - Semester 1"
   courses:
-    - { code: "", name: "Prak. VLSI & Piranti Terprogram" }  # code not found yet
+    - { code: TE045108, name: "Prak. VLSI & Piranti Terprogram" }
     - { code: TE045109, name: "Prak. IoT & Jaringan Sensor" }
     - { code: TE045107, name: "Prak. Pengolahan Sinyal" }
     - { code: TI26047407, name: "Fisika Dasar" }
