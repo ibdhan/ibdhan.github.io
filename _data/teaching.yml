@@ -1,0 +1,28 @@
+# Teaching by semester, newest first.
+- term: "[TODO] 2026/2027 - Semester 1"
+  courses:
+    - { code: "[TODO]", name: "VLSI & Piranti Terprogram" }
+    - { code: "[TODO]", name: "Prak. VLSI & FPGA" }
+
+- term: "2025/2026 - Semester 2"
+  courses:
+    - { code: TE044102, name: "Instrumentasi Elektronika" }
+    - { code: TE044108, name: "Prak. Sensor & Aktuator" }
+    - { code: TE044108, name: "Prak. Elektronika Industri 2" }
+    - { code: TE03419, name: "Prak. Pengolahan Sinyal" }
+
+- term: "2025/2026 - Semester 1"
+  courses:
+    - { code: TE03116, name: "Gambar Teknik" }
+    - { code: TE04116, name: "Workshop Gambar Teknik" }
+    - { code: TE041108, name: "Prak. Fisika & Elektromagnet" }
+    - { code: TE045107, name: "Prak. Pengolahan Sinyal" }
+    - { code: TE045109, name: "Prak. IoT & Jaringan Sensor" }
+
+- term: "2024/2025 - Semester 2"
+  courses:
+    - { code: TE044108, name: "Prak. Sensor & Aktuator" }
+
+- term: "2024/2025 - Semester 1"
+  courses:
+    - { code: TE041108, name: "Prak. Fisika & Elektromagnet" }

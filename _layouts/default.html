@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    {% include head.html %}
+</head>
+
+<body{% if page.body_class %} class="{{ page.body_class }}"{% endif %}>
+
+    {% include header.html %}
+
+    <main>
+        {%- unless page.hero -%}
+        <div class="page-spacer"></div>
+        {%- endunless -%}
+        {{ content }}
+    </main>
+
+    {% include footer.html %}
+
+    <script src="{{ '/js/main.js' | relative_url }}"></script>
+</body>
+
+</html>

@@ -122,6 +122,7 @@ img {
     margin-bottom: 3rem;
 }
 
+.section-title h1,
 .section-title h2 {
     font-size: 2.2rem;
     position: relative;
@@ -234,13 +235,14 @@ img {
 }
 
 .logo {
-    font-size: 1.5rem;
     font-weight: 800;
     color: var(--primary-color);
     letter-spacing: -0.5px;
     display: flex;
     align-items: center;
     gap: 0.75rem;
+    white-space: nowrap;
+    font-size: 1.25rem;
 }
 
 .logo-icon {
@@ -423,7 +425,7 @@ img {
     flex: 1;
 }
 
-.resume-bio h2 {
+.resume-bio h1 {
     font-size: 2.5rem;
     margin-bottom: 0.5rem;
 }
@@ -1108,7 +1110,7 @@ img {
     opacity: 0.2;
 }
 
-.error-404 h2 {
+.error-404 h1 {
     font-size: 2.5rem;
     margin-bottom: 1rem;
 }
@@ -1117,4 +1119,98 @@ img {
     font-size: 1.2rem;
     color: var(--text-light);
     margin-bottom: 2rem;
+}
+
+/* 
+=======================================
+   JEKYLL REVAMP ADDITIONS (content phase;
+   full visual redesign comes later)
+=======================================
+*/
+.page-spacer {
+    height: 100px;
+}
+
+.subsection-title {
+    font-size: 1.6rem;
+    color: var(--primary-color);
+    margin: 3rem 0 1.25rem;
+}
+
+.resume-section > h3 i {
+    margin-right: 10px;
+}
+
+.theme-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.25rem;
+}
+
+.theme-card {
+    background: var(--bg-main);
+    border: 1px solid var(--border-color);
+    border-top: 4px solid var(--accent-color);
+    border-radius: 8px;
+    padding: 1.25rem 1.4rem;
+    box-shadow: var(--shadow-sm);
+}
+
+.theme-card h3,
+.theme-card h4 {
+    font-size: 1.1rem;
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+}
+
+.theme-card h3 i,
+.theme-card h4 i {
+    color: var(--accent-color);
+    margin-right: 0.4rem;
+}
+
+.theme-card p {
+    color: var(--text-light);
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+.research-summary {
+    color: var(--text-light);
+    font-size: 0.95rem;
+    margin: 0.4rem 0 0.6rem;
+}
+
+
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.25rem;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.contact-card {
+    background: var(--bg-main);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 1.25rem 1.4rem;
+    box-shadow: var(--shadow-sm);
+}
+
+.contact-card h3 {
+    font-size: 1.05rem;
+    color: var(--primary-color);
+    margin-bottom: 0.4rem;
+}
+
+.contact-card h3 i {
+    color: var(--accent-color);
+    margin-right: 0.4rem;
+}
+
+.contact-card p {
+    margin: 0;
+    color: var(--text-light);
 }

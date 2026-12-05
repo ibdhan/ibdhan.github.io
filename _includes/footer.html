@@ -1,0 +1,18 @@
+<footer class="footer">
+    <div class="container footer-container">
+        <div class="footer-info">
+            <h3>{{ site.author.name }}</h3>
+            <p>Lecturer at PENS</p>
+        </div>
+        <div class="footer-contact">
+            <p><i class="fas fa-envelope"></i> {{ site.author.email_display }}</p>
+            <p><i class="fas fa-map-marker-alt"></i> Office: {{ site.author.office }}</p>
+        </div>
+        <div class="footer-social">
+            {% include social.html %}
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; {{ site.time | date: "%Y" }} {{ site.author.name }}.</p>
+    </div>
+</footer>

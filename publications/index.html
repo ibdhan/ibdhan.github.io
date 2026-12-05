@@ -1,95 +1,37 @@
-<!DOCTYPE html>
-<html lang="en">
+---
+title: Publications
+description: Journal and conference publications by Ibnu Cipta Ramadhan, with links to Google Scholar, SINTA, and ORCID.
+body_class: page-publications
+---
+<section id="publications" class="publications section bg-light">
+    <div class="container">
+        <div class="section-title">
+            <h1>Publications</h1>
+            <div class="underline"></div>
+            <p class="section-subtitle">
+                Full and up-to-date list:
+                <a href="{{ site.author.links.scholar }}" target="_blank" rel="noopener">Google Scholar</a> ·
+                <a href="{{ site.author.links.sinta }}" target="_blank" rel="noopener">SINTA</a> ·
+                <a href="{{ site.author.links.orcid }}" target="_blank" rel="noopener">ORCID</a>
+            </p>
+        </div>
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Publications by Ibnu C. Ramadhan">
-    <title>Publications - Ibnu</title>
-    <!-- Favicon -->
-    <link rel="icon" type="image/png" href="/assets/images/favicon-no-bg-8bit.png">
-    <link rel="apple-touch-icon" href="/assets/images/favicon-no-bg-8bit.png">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
-        rel="stylesheet">
-
-    <link rel="stylesheet" href="/css/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-</head>
-
-<body class="page-publications">
-
-    <div id="header-placeholder"></div>
-
-    <main>
-        <div style="height: 100px;"></div>
-
-        <!-- Publications Section -->
-        <section id="publications" class="publications section bg-light">
-            <div class="container">
-                <div class="section-title">
-                    <h2>Publications</h2>
-                    <div class="underline"></div>
-                </div>
-
-                <div class="publications-list">
-                    <div class="publication-item">
-                        <div class="pub-year">2025</div>
-                        <div class="pub-details">
-                            <h3 class="pub-title">Implementasi Media Informasi Berbasis Running Text untuk Meningkatkan
-                                Efisiensi dan Efektivitas Penyampaian Informasi di Kelurahan Keputih</h3>
-                            <p class="pub-authors">N. Tamami, <strong>I. C. Ramadhan</strong>, K. Alfathdyanto, Madyono,
-                                H. Hermawan, H. M. Rosalinda, A. W. R. Gusti, and W. Trisniani</p>
-                            <p class="pub-venue"><em>j-dinamika</em>, vol. 10, no. 2, pp. 254–260, Aug. 2025.</p>
-                            <div class="pub-links">
-                                <a href="https://doi.org/10.25047/j-dinamika.v10i2.5625" target="_blank"
-                                    class="pub-link"><i class="fas fa-external-link-alt"></i> DOI</a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="publication-item">
-                        <div class="pub-year">2025</div>
-                        <div class="pub-details">
-                            <h3 class="pub-title">YOLOv11-Based Detection of Indonesian Traffic Signs: Transfer Learning
-                                vs. From-Scratch Training</h3>
-                            <p class="pub-authors"><strong>I. C. Ramadhan</strong>, A. Hendriawan, and H. Oktavianto</p>
-                            <p class="pub-venue"><em>Journal of Applied Informatics and Computing (JAIC)</em>, vol. 9,
-                                no. 4, pp. 1363–1373, Aug. 2025.</p>
-                            <div class="pub-links">
-                                <a href="https://jurnal.polibatam.ac.id/index.php/JAIC/article/view/9718/2938"
-                                    target="_blank" class="pub-link"><i class="fas fa-file-pdf"></i> PDF</a>
-                                <a href="https://doi.org/10.30871/jaic.v9i4.9718" target="_blank" class="pub-link"><i
-                                        class="fas fa-external-link-alt"></i> DOI</a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="publication-item">
-                        <div class="pub-year">2023</div>
-                        <div class="pub-details">
-                            <h3 class="pub-title">Towards Real-Time Graph Neural Network-Based 3D Object Detection for
-                                Autonomous Vehicles</h3>
-                            <p class="pub-authors"><strong>I. C. Ramadhan</strong>, B. R. Trilaksono, and E. M. I.
-                                Hidayat</p>
-                            <p class="pub-venue"><em>2023 19th IEEE International Colloquium on Signal Processing & Its
-                                    Applications (CSPA)</em>, Kedah, Malaysia: IEEE, pp. 105–110.</p>
-                            <div class="pub-links">
-                                <a href="https://doi.org/10.1109/CSPA57446.2023.10087809" target="_blank"
-                                    class="pub-link"><i class="fas fa-external-link-alt"></i> DOI</a>
-                            </div>
-                        </div>
+        <div class="publications-list">
+            {%- for pub in site.data.publications %}
+            <div class="publication-item">
+                <div class="pub-year">{{ pub.year }}</div>
+                <div class="pub-details">
+                    <h3 class="pub-title">{{ pub.title }}</h3>
+                    <p class="pub-authors">{{ pub.authors }}</p>
+                    <p class="pub-venue">{{ pub.venue }}</p>
+                    <div class="pub-links">
+                        {%- for l in pub.links %}
+                        <a href="{{ l.url }}" target="_blank" rel="noopener" class="pub-link"><i class="{{ l.icon }}"></i> {{ l.label }}</a>
+                        {%- endfor %}
                     </div>
                 </div>
             </div>
-        </section>
-    </main>
-
-    <div id="footer-placeholder"></div>
-
-    <script src="/js/main.js"></script>
-</body>
-
-</html>
+            {%- endfor %}
+        </div>
+    </div>
+</section>

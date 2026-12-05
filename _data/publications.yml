@@ -1,0 +1,22 @@
+# Publications, newest first. Author lists keep citation format; wrap own name in <strong>.
+- year: 2025
+  title: "Implementasi Media Informasi Berbasis Running Text untuk Meningkatkan Efisiensi dan Efektivitas Penyampaian Informasi di Kelurahan Keputih"
+  authors: "N. Tamami, <strong>I. C. Ramadhan</strong>, K. Alfathdyanto, Madyono, H. Hermawan, H. M. Rosalinda, A. W. R. Gusti, and W. Trisniani"
+  venue: "<em>j-dinamika</em>, vol. 10, no. 2, pp. 254–260, Aug. 2025."
+  links:
+    - { label: DOI, icon: fas fa-external-link-alt, url: "https://doi.org/10.25047/j-dinamika.v10i2.5625" }
+
+- year: 2025
+  title: "YOLOv11-Based Detection of Indonesian Traffic Signs: Transfer Learning vs. From-Scratch Training"
+  authors: "<strong>I. C. Ramadhan</strong>, A. Hendriawan, and H. Oktavianto"
+  venue: "<em>Journal of Applied Informatics and Computing (JAIC)</em>, vol. 9, no. 4, pp. 1363–1373, Aug. 2025."
+  links:
+    - { label: PDF, icon: fas fa-file-pdf, url: "https://jurnal.polibatam.ac.id/index.php/JAIC/article/view/9718/2938" }
+    - { label: DOI, icon: fas fa-external-link-alt, url: "https://doi.org/10.30871/jaic.v9i4.9718" }
+
+- year: 2023
+  title: "Towards Real-Time Graph Neural Network-Based 3D Object Detection for Autonomous Vehicles"
+  authors: "<strong>I. C. Ramadhan</strong>, B. R. Trilaksono, and E. M. I. Hidayat"
+  venue: "<em>2023 19th IEEE International Colloquium on Signal Processing &amp; Its Applications (CSPA)</em>, Kedah, Malaysia: IEEE, pp. 105–110."
+  links:
+    - { label: DOI, icon: fas fa-external-link-alt, url: "https://doi.org/10.1109/CSPA57446.2023.10087809" }
