@@ -25,7 +25,7 @@ author:
     github: "https://github.com/ibdhan"
 
 # GoatCounter analytics: fill in the site code (e.g. "ibdhan") to enable.
-goatcounter: ""
+goatcounter: "ibdhan"
 
 # jekyll-seo-tag
 title_separator: "|"
